@@ -1,7 +1,7 @@
 ---
 title: "Science Operations Remote Access"
 subtitle: "A step-by-step guide to Evergreen's MyWorkstation service"
-date: 2026-12-14
+date: last-modified
 format:
   html:
     toc: true
@@ -11,7 +11,7 @@ format:
     link-external-newwindow: true
 ---
 
-Use Evergreen's [MyWorkstation](https://myworkstation.evergreen.edu) portal to connect to a Science Operations computer [SC-Fire].
+Use Evergreen's [MyWorkstation](https://myworkstation.evergreen.edu) portal to connect to Science Operations Gateway computer [SC-Fire].
 Once connected to SC-Fire, you can RDP into other computers on the network.
 
 ::: {.callout-note}
@@ -26,16 +26,25 @@ Once connected to SC-Fire, you can RDP into other computers on the network.
 
 ## Before you begin
 
-- Have your Evergreen account username and password ready.
-- Have access to the phone or other verification method registered to your account. Sign-in may request a six-digit code.
-- Use a private, trusted, up-to-date device and a secure network. Avoid public or shared computers.
-- Save your work as you go. The remote desktop may take over most or all of your screen.
-
 ::: {.callout-important}
 MFA (multi-factor authentication) is required for Evergreen accounts using the MyWorkstation portal.
 :::
 
-## Prepare your device
+::: {.callout-note}
+## Android
+
+- Easiest is to use the [Microsoft Authenticator](https://play.google.com/store/apps/details?id=com.azure.authenticator&hl=en-US) app on your phone.
+- It's possible to use Google Authenticator, but that requires additional setup. See your [System Administrator](https://github.com/DavidGeeraerts) for guidance.
+:::
+
+::: {.callout-note}
+## IOS
+
+- Easiest is to use the [Microsoft Authenticator](https://www.microsoft.com/en-us/security/authenticator/mobile-app?ocid=authenticator_marketing_qrcode#) app on your phone.
+
+:::
+
+## Prepare your computer for remote desktop protocol (RDP)
 
 ::: {.callout-note collapse="true"}
 ### Windows
@@ -102,11 +111,20 @@ The CAL computer's Windows desktop may fill your screen. Use the remote desktop 
 Files and applications inside the remote session may be separate from those on your own device. Save your work to an approved location you can access later, and check Evergreen's guidance if you need to move files between computers.
 :::
 
-## Sign out when finished
+### 7. Applications
 
-Sign out of Windows **inside the remote session** when you are done. Closing the browser or minimizing the remote desktop does not necessarily sign you out.
+#### SumatraPDF
+![](/assets/images/Sumatra-PDF.jpg)
+- PDF Reader
 
-In the remote Windows desktop, open **Start**, select your account or power menu, then choose **Sign out**. Wait for the session to close before leaving the device.
+#### IRfanview
+![](/assets/images/Irfanview.jpg)
+- Image Viewer
+
+## Sign out or disconnect when finished
+
+- Sign out will close (terminate) all programs and end the session. You will need to start a new session next time you connect.
+- Disconnect will leave programs running on the remote computer. You can reconnect later to continue your work.
 
 ## Troubleshooting
 
