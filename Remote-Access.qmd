@@ -81,17 +81,24 @@ If prompted to choose an account, select your `@evergreen.edu` account. If it is
 
 ### 2. Sign in and verify your identity
 
-Enter your Evergreen account password. Complete the additional verification prompt using the method shown on screen; this may be a six-digit text-message code.
+Enter your Evergreen account password. Complete MFA; this will require using the authentication app, or other method available from Microsoft, to verify your identity.
 
-If the page asks you to register or update a phone number, follow the instructions displayed by Evergreen. Never send a verification code to another person.
+![MFA](/assets/images/M365-Login-Window.jpg)
+
 
 ### 3. Launch the workstation
 
 Select **Access workstation** (or the workstation tile you need, such as a two-monitor option if one is available). The portal downloads a Remote Desktop connection file with the `.rdp` extension.
 
+![](/assets/images/TESC-Access-Workstation.jpg)
+
+
 ::: {.callout-tip}
 If you don't see the download, check your browser's download list or your device's **Downloads** folder.
 :::
+
+![](/assets/images/RDP-File.jpg)
+
 
 ### 4. Open the connection file
 
@@ -101,14 +108,20 @@ If you don't see the download, check your browser's download list or your device
 
 ### 5. Confirm the connection
 
-Your device may display a publisher or certificate confirmation before connecting. Continue only if you started this connection from the official MyWorkstation portal and the prompt matches the CAL connection you expect. If anything looks unexpected, cancel and contact Evergreen support rather than approving it.
+Your device may display a publisher or certificate confirmation before connecting. Continue only if you started this connection from the official MyWorkstation portal and the prompt matches the connection you expect. If anything looks unexpected, cancel and contact Evergreen support rather than approving it.
+
+![](/assets/images/RDP-Warning.jpg)
+
+![](/assets/images/RDP-Certificate.jpeg)
 
 ### 6. Work in the remote desktop
 
-The CAL computer's Windows desktop may fill your screen. Use the remote desktop toolbar or controls to minimize the session and return to your own device. Open programs from the remote computer's Start menu.
+::: {.callout-note}
+From SC-Fire, you can RDP to other computers on the network.
+:::
 
 ::: {.callout-note}
-Files and applications inside the remote session may be separate from those on your own device. Save your work to an approved location you can access later, and check Evergreen's guidance if you need to move files between computers.
+Files and applications inside the remote session may be separate from those on your own device. Save your work to an approved location you can access later.
 :::
 
 ### 7. Applications
