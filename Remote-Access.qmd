@@ -1,6 +1,8 @@
 ---
 title: "Science Operations Remote Access"
 subtitle: "A step-by-step guide to Evergreen's MyWorkstation service"
+lang: en
+author: "David Geeraerts"
 date: last-modified
 format:
   html:
@@ -13,6 +15,15 @@ format:
 
 Use Evergreen's [MyWorkstation](https://myworkstation.evergreen.edu) portal to connect to Science Operations Gateway computer [SC-Fire].
 Once connected to SC-Fire, you can RDP into other computers on the network.
+
+::: {.callout-caution collapse="true"}
+## SC-Fire
+
+- RDP Gateway to other computers on the LAN.
+- On the office network.
+- Runs Gigatrak Testing & Development instance.
+
+:::
 
 ::: {.callout-note}
 
@@ -77,7 +88,7 @@ The original handout points Chromebook users to Microsoft's **Remote Desktop (Pr
 
 In a browser, go to [myworkstation.evergreen.edu](https://myworkstation.evergreen.edu).
 
-If prompted to choose an account, select your `@evergreen.edu` account. If it isn't listed, choose the option to use another account and enter your Evergreen credentials.
+Use your `@evergreen.edu` account to sign in.
 
 ### 2. Sign in and verify your identity
 

@@ -3,6 +3,7 @@ project:
 
 website:
   title: "Scientific-Computing Documentation"
+  llms-txt: true
   navbar:
     left:
       - href: index.qmd

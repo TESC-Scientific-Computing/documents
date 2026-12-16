@@ -6,7 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-12-14">
+<meta name="author" content="David Geeraerts">
+<meta name="dcterms.date" content="2026-12-16">
 
 <title>Science Operations Remote Access – Scientific-Computing Documentation</title>
 <style>
@@ -143,11 +144,17 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>David Geeraerts </p>
+          </div>
+  </div>
     
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 14, 2026</p>
+      <p class="date">December 16, 2026</p>
     </div>
   </div>
   
@@ -159,7 +166,27 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Use Evergreen’s <a href="https://myworkstation.evergreen.edu">MyWorkstation</a> portal to connect to Science Operations Gateway computer [SC-Fire]. Once connected to SC-Fire, you can RDP into other computers on the network.</p>
+<p>Use Evergreen’s <a href="https://myworkstation.evergreen.edu">MyWorkstation</a> portal to connect to Science Operations Gateway computer <a href="#sc-fire">SC-Fire</a>. Once connected to SC-Fire, you can RDP into other computers on the network.</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Caution</span>SC-Fire
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>RDP Gateway to other computers on the LAN.</li>
+<li>On the office network.</li>
+<li>Runs Gigatrak Testing &amp; Development instance.</li>
+</ul>
+</div>
+</div>
+</div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -228,7 +255,7 @@ Important
 <section id="prepare-your-computer-for-remote-desktop-protocol-rdp" class="level2" data-number="2">
 <h2 data-number="2" class="anchored" data-anchor-id="prepare-your-computer-for-remote-desktop-protocol-rdp"><span class="header-section-number">2</span> Prepare your computer for remote desktop protocol (RDP)</h2>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -237,27 +264,9 @@ Important
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Windows includes a Remote Desktop client. No separate app installation is normally required.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Mac
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Install Windows App from the Apple App Store before connecting.</strong> The app was previously called Microsoft Remote Desktop.</p>
-<p><a href="https://apps.apple.com/us/app/windows-app/id1295203466?mt=12">Get Windows App from the Mac App Store</a></p>
-<p>After you launch a workstation from MyWorkstation, open the downloaded <code>.rdp</code> file with <strong>Windows App</strong>. If macOS asks which app to use, select Windows App.</p>
+<p>Windows includes a Remote Desktop client. No separate app installation is normally required.</p>
 </div>
 </div>
 </div>
@@ -267,11 +276,29 @@ Important
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Chromebook
+<span class="screen-reader-only">Note</span>Mac
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>Install Windows App from the Apple App Store before connecting.</strong> The app was previously called Microsoft Remote Desktop.</p>
+<p><a href="https://apps.apple.com/us/app/windows-app/id1295203466?mt=12">Get Windows App from the Mac App Store</a></p>
+<p>After you launch a workstation from MyWorkstation, open the downloaded <code>.rdp</code> file with <strong>Windows App</strong>. If macOS asks which app to use, select Windows App.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Chromebook
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The original handout points Chromebook users to Microsoft’s <strong>Remote Desktop (Preview)</strong> app on Google Play. App names and availability can change, so check <a href="https://helpwiki.evergreen.edu/wiki/index.php/Guidelines_for_Using_MyWorkstation">Evergreen’s MyWorkstation guidance</a> for current Chromebook instructions before installing or connecting.</p>
 <p><a href="https://play.google.com/store/apps/details?id=com.microsoft.rdc.androidx">Open the Remote Desktop app listing on Google Play</a></p>
@@ -284,7 +311,7 @@ Important
 <section id="open-the-myworkstation-portal" class="level3" data-number="3.1">
 <h3 data-number="3.1" class="anchored" data-anchor-id="open-the-myworkstation-portal"><span class="header-section-number">3.1</span> 1. Open the MyWorkstation portal</h3>
 <p>In a browser, go to <a href="https://myworkstation.evergreen.edu">myworkstation.evergreen.edu</a>.</p>
-<p>If prompted to choose an account, select your <code>@evergreen.edu</code> account. If it isn’t listed, choose the option to use another account and enter your Evergreen credentials.</p>
+<p>Use your <code>@evergreen.edu</code> account to sign in.</p>
 </section>
 <section id="sign-in-and-verify-your-identity" class="level3" data-number="3.2">
 <h3 data-number="3.2" class="anchored" data-anchor-id="sign-in-and-verify-your-identity"><span class="header-section-number">3.2</span> 2. Sign in and verify your identity</h3>
