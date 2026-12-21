@@ -13,42 +13,69 @@ format:
     link-external-newwindow: true
 ---
 
+## Overview
 Use Evergreen's [MyWorkstation](https://myworkstation.evergreen.edu) portal to connect to Science Operations Gateway computer [SC-Fire].
 Once connected to SC-Fire, you can RDP into other computers on the network.
+E.g. You can remote into mini-HPC system SC-CAL-R-00
 
 ::: {.callout-caution collapse="true"}
+## Personal vs. work computers
+
+Don't bring down the network with your personal device, so if you have your work computer, use that. Otherwise make sure your personal device is up to date with the latest security patches.
+:::
+
+::: {.callout-note collapse="true"}
 ## SC-Fire
 
 - RDP Gateway to other computers on the LAN.
 - On the office network.
 - Runs Gigatrak Testing & Development instance.
-
 :::
 
-::: {.callout-note}
-
-## At a glance
+### At a glance
 
 1. Non-Windows devices: Ensure you have necessary apps installed (Windows App for Mac, Remote Desktop for Chromebook).
 2. Sign in to [MyWorkstation](https://myworkstation.evergreen.edu).
-3. Launch a workstation and open the downloaded `.rdp` file.
+3. Launch Workstation from [MyWorkstation](https://myworkstation.evergreen.edu) and open the downloaded `.rdp` file.
 4. Sign out or disconnect from the remote Windows session when you're finished.
+
+
+::: {.callout-warning collapse="true"}
+## RDP files
+
+**RDP files are time sensitive and expire after a period of time.** If you try to use an expired RDP file, you will need to download a new one from the MyWorkstation portal.
+RDP files are used to establish a remote desktop connection to a Windows machine. They contain the necessary information to connect to the remote computer, such as the IP address, port number, and authentication details.
+
 :::
 
 ## Before you begin
 
 ::: {.callout-important}
-MFA (multi-factor authentication) is required for Evergreen accounts using the MyWorkstation portal.
+[Microsoft MFA (multi-factor authentication)](https://portal.microsoft.com/) is required for Evergreen accounts using the [MyWorkstation portal](https://myworkstation.evergreen.edu).
+
+***All browsers should work, but if you run into an issue/error, try another browser.***
+
+- DuckDuckGo
+- Firefox
+- Chromium
+- Google Chrome
+- Microsoft Edge
+- Safari
+
+- boutique browsers {Brave, Vivaldi, LadyBird} may work, but are not officially supported.
+
+
+
 :::
 
-::: {.callout-note}
+::: {.callout-note collapse="true"}
 ## Android
 
 - Easiest is to use the [Microsoft Authenticator](https://play.google.com/store/apps/details?id=com.azure.authenticator&hl=en-US) app on your phone.
 - It's possible to use Google Authenticator, but that requires additional setup. See your [System Administrator](https://github.com/DavidGeeraerts) for guidance.
 :::
 
-::: {.callout-note}
+::: {.callout-note collapse="true"}
 ## IOS
 
 - Easiest is to use the [Microsoft Authenticator](https://www.microsoft.com/en-us/security/authenticator/mobile-app?ocid=authenticator_marketing_qrcode#) app on your phone.
@@ -97,6 +124,12 @@ Enter your Evergreen account password. Complete MFA; this will require using the
 ![MFA](/assets/images/M365-Login-Window.jpg)
 
 
+::: {.callout-note collapse="true"}
+## Already Authenticated...
+
+If you are already signed into Microsoft 365 on your device, you may not be prompted for your password or MFA. If you are prompted, follow the instructions to complete the sign-in process.
+:::
+
 ### 3. Launch the workstation
 
 Select **Access workstation** (or the workstation tile you need, such as a two-monitor option if one is available). The portal downloads a Remote Desktop connection file with the `.rdp` extension.
@@ -121,34 +154,84 @@ If you don't see the download, check your browser's download list or your device
 
 Your device may display a publisher or certificate confirmation before connecting. Continue only if you started this connection from the official MyWorkstation portal and the prompt matches the connection you expect. If anything looks unexpected, cancel and contact Evergreen support rather than approving it.
 
+::: {.callout-warning}
+## RDP warning
+
+Depending on your device security settings, you may see a warning about opening the RDP file. This is normal for RDP connections.
+
 ![](/assets/images/RDP-Warning.jpg)
 
+:::
+
+::: {.callout-warning}
+## RDP Certificate warning
+
+You will receive a warning about the certificate for the remote computer. This is normal for RDP connections. If you started this connection from the official MyWorkstation portal and the prompt matches the connection you expect, you can continue.
+
 ![](/assets/images/RDP-Certificate.jpeg)
+
+:::
+
 
 ### 6. Work in the remote desktop
 
 ::: {.callout-note}
+## Remote Desktop Navigation on the LAN (Local Area Network)
+
 From SC-Fire, you can RDP to other computers on the network.
+
+- For example, you can remote into mini-HPC system SC-CAL-R-00.
+- you can remote into SSC Staff computers.
+
 :::
 
-::: {.callout-note}
-Files and applications inside the remote session may be separate from those on your own device. Save your work to an approved location you can access later.
+::: {.callout-warning}
+## Important Considerations
+
+- Files and applications inside the remote session may be separate from those on your own device. Save your work to an approved location you can access later.
+- Your desktop shortcuts and internet bookmarks will not be accessible in SC-Fire and will need to be saved to your OneDrive folder prior to using the RDP.
+- Save your work to an approved location you can access later. OneDrive is a good choice for saving files you want to access later from your own device.
+
 :::
 
-### 7. Applications
+### 7. Microsoft OneDrive
+
+- If you see OneDrive in the system tray greyed out, it means you are not logged into OneDrive. You will need to log in to use OneDrive.
+![OneDrive greyed out](/assets/images/OneDrive-system-tray.jpg)
+
+- If you don't see OneDrive in the system tray, open it from the Windows start menu. You will need to log in to use OneDrive.
+
+![OneDrive App](/assets/images/OneDrive-app.jpg)
+
+- Log into OneDrive with your Evergreen account. You may need to verify your identity with MFA.
+
+::: {.callout-warning}
+## Desktop files
+- Files saved to the desktop while using the RDP will be accessible on a future RDP session but will not be available on your desktop from other devices. Save files to OneDrive or another approved location if you want to access them later from your own device.
+:::
+
+
+### 8. Standard Applications on SC-Fire
 
 #### SumatraPDF
-![](/assets/images/Sumatra-PDF.jpg)
+![PDF Reader](/assets/images/Sumatra-PDF.jpg)
 - PDF Reader
 
 #### IRfanview
-![](/assets/images/Irfanview.jpg)
+![Image Viewer](/assets/images/Irfanview.jpg)
 - Image Viewer
 
-## Sign out or disconnect when finished
+## 9. Tips & Tricks (Best Practices)
 
-- Sign out will close (terminate) all programs and end the session. You will need to start a new session next time you connect.
-- Disconnect will leave programs running on the remote computer. You can reconnect later to continue your work.
+- Clipboard should be available between your local device and the remote desktop. Copy and paste text or files as needed.
+- If you rely heavily on browser bookmarks, consider setting up an account with the browser provider (e.g., Firefox, Chrome) and signing in to sync bookmarks across devices. This will allow you to access your bookmarks from the remote desktop.
+
+
+## 10. Sign out or disconnect when finished
+
+- ***Sign out*** will close (terminate) all programs and end the session. You will need to start a new session next time you connect.
+- ***Disconnect*** will leave programs running on the remote computer. You can reconnect later to continue your work.
+
 
 ## Troubleshooting
 

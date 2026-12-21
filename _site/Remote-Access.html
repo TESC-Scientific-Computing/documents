@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="David Geeraerts">
-<meta name="dcterms.date" content="2026-12-16">
+<meta name="dcterms.date" content="2026-12-21">
 
 <title>Science Operations Remote Access – Scientific-Computing Documentation</title>
 <style>
@@ -123,11 +123,13 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#before-you-begin" id="toc-before-you-begin" class="nav-link active" data-scroll-target="#before-you-begin"><span class="header-section-number">1</span> Before you begin</a></li>
-  <li><a href="#prepare-your-computer-for-remote-desktop-protocol-rdp" id="toc-prepare-your-computer-for-remote-desktop-protocol-rdp" class="nav-link" data-scroll-target="#prepare-your-computer-for-remote-desktop-protocol-rdp"><span class="header-section-number">2</span> Prepare your computer for remote desktop protocol (RDP)</a></li>
-  <li><a href="#connect-to-a-workstation" id="toc-connect-to-a-workstation" class="nav-link" data-scroll-target="#connect-to-a-workstation"><span class="header-section-number">3</span> Connect to a workstation</a></li>
-  <li><a href="#sign-out-or-disconnect-when-finished" id="toc-sign-out-or-disconnect-when-finished" class="nav-link" data-scroll-target="#sign-out-or-disconnect-when-finished"><span class="header-section-number">4</span> Sign out or disconnect when finished</a></li>
-  <li><a href="#troubleshooting" id="toc-troubleshooting" class="nav-link" data-scroll-target="#troubleshooting"><span class="header-section-number">5</span> Troubleshooting</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview"><span class="header-section-number">1</span> Overview</a></li>
+  <li><a href="#before-you-begin" id="toc-before-you-begin" class="nav-link" data-scroll-target="#before-you-begin"><span class="header-section-number">2</span> Before you begin</a></li>
+  <li><a href="#prepare-your-computer-for-remote-desktop-protocol-rdp" id="toc-prepare-your-computer-for-remote-desktop-protocol-rdp" class="nav-link" data-scroll-target="#prepare-your-computer-for-remote-desktop-protocol-rdp"><span class="header-section-number">3</span> Prepare your computer for remote desktop protocol (RDP)</a></li>
+  <li><a href="#connect-to-a-workstation" id="toc-connect-to-a-workstation" class="nav-link" data-scroll-target="#connect-to-a-workstation"><span class="header-section-number">4</span> Connect to a workstation</a></li>
+  <li><a href="#tips-tricks-best-practices" id="toc-tips-tricks-best-practices" class="nav-link" data-scroll-target="#tips-tricks-best-practices"><span class="header-section-number">5</span> 9. Tips &amp; Tricks (Best Practices)</a></li>
+  <li><a href="#sign-out-or-disconnect-when-finished" id="toc-sign-out-or-disconnect-when-finished" class="nav-link" data-scroll-target="#sign-out-or-disconnect-when-finished"><span class="header-section-number">6</span> 10. Sign out or disconnect when finished</a></li>
+  <li><a href="#troubleshooting" id="toc-troubleshooting" class="nav-link" data-scroll-target="#troubleshooting"><span class="header-section-number">7</span> Troubleshooting</a></li>
   </ul>
 </nav>
     </div>
@@ -154,7 +156,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 16, 2026</p>
+      <p class="date">December 21, 2026</p>
     </div>
   </div>
   
@@ -166,18 +168,36 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Use Evergreen’s <a href="https://myworkstation.evergreen.edu">MyWorkstation</a> portal to connect to Science Operations Gateway computer <a href="#sc-fire">SC-Fire</a>. Once connected to SC-Fire, you can RDP into other computers on the network.</p>
+<section id="overview" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="overview"><span class="header-section-number">1</span> Overview</h2>
+<p>Use Evergreen’s <a href="https://myworkstation.evergreen.edu">MyWorkstation</a> portal to connect to Science Operations Gateway computer <a href="#sc-fire">SC-Fire</a>. Once connected to SC-Fire, you can RDP into other computers on the network. E.g. You can remote into mini-HPC system SC-CAL-R-00</p>
 <div class="callout callout-style-default callout-caution callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Caution</span>SC-Fire
+<span class="screen-reader-only">Caution</span>Personal vs.&nbsp;work computers
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Don’t bring down the network with your personal device, so if you have your work computer, use that. Otherwise make sure your personal device is up to date with the latest security patches.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>SC-Fire
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li>RDP Gateway to other computers on the LAN.</li>
@@ -187,26 +207,34 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
+<section id="at-a-glance" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="at-a-glance"><span class="header-section-number">1.1</span> At a glance</h3>
+<ol type="1">
+<li>Non-Windows devices: Ensure you have necessary apps installed (Windows App for Mac, Remote Desktop for Chromebook).</li>
+<li>Sign in to <a href="https://myworkstation.evergreen.edu">MyWorkstation</a>.</li>
+<li>Launch Workstation from <a href="https://myworkstation.evergreen.edu">MyWorkstation</a> and open the downloaded <code>.rdp</code> file.</li>
+<li>Sign out or disconnect from the remote Windows session when you’re finished.</li>
+</ol>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>At a glance
+<span class="screen-reader-only">Warning</span>RDP files
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<ol type="1">
-<li>Non-Windows devices: Ensure you have necessary apps installed (Windows App for Mac, Remote Desktop for Chromebook).</li>
-<li>Sign in to <a href="https://myworkstation.evergreen.edu">MyWorkstation</a>.</li>
-<li>Launch a workstation and open the downloaded <code>.rdp</code> file.</li>
-<li>Sign out or disconnect from the remote Windows session when you’re finished.</li>
-</ol>
+<p><strong>RDP files are time sensitive and expire after a period of time.</strong> If you try to use an expired RDP file, you will need to download a new one from the MyWorkstation portal. RDP files are used to establish a remote desktop connection to a Windows machine. They contain the necessary information to connect to the remote computer, such as the IP address, port number, and authentication details.</p>
 </div>
 </div>
-<section id="before-you-begin" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="before-you-begin"><span class="header-section-number">1</span> Before you begin</h2>
+</div>
+</section>
+</section>
+<section id="before-you-begin" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="before-you-begin"><span class="header-section-number">2</span> Before you begin</h2>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -217,18 +245,30 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>MFA (multi-factor authentication) is required for Evergreen accounts using the MyWorkstation portal.</p>
+<p><a href="https://portal.microsoft.com/">Microsoft MFA (multi-factor authentication)</a> is required for Evergreen accounts using the <a href="https://myworkstation.evergreen.edu">MyWorkstation portal</a>.</p>
+<p><strong><em>All browsers should work, but if you run into an issue/error, try another browser.</em></strong></p>
+<ul>
+<li><p>DuckDuckGo</p></li>
+<li><p>Firefox</p></li>
+<li><p>Chromium</p></li>
+<li><p>Google Chrome</p></li>
+<li><p>Microsoft Edge</p></li>
+<li><p>Safari</p></li>
+<li><p>boutique browsers {Brave, Vivaldi, LadyBird} may work, but are not officially supported.</p></li>
+</ul>
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 <span class="screen-reader-only">Note</span>Android
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li>Easiest is to use the <a href="https://play.google.com/store/apps/details?id=com.azure.authenticator&amp;hl=en-US">Microsoft Authenticator</a> app on your phone.</li>
@@ -236,26 +276,30 @@ Important
 </ul>
 </div>
 </div>
+</div>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 <span class="screen-reader-only">Note</span>IOS
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li>Easiest is to use the <a href="https://www.microsoft.com/en-us/security/authenticator/mobile-app?ocid=authenticator_marketing_qrcode#">Microsoft Authenticator</a> app on your phone.</li>
 </ul>
 </div>
 </div>
+</div>
 </section>
-<section id="prepare-your-computer-for-remote-desktop-protocol-rdp" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="prepare-your-computer-for-remote-desktop-protocol-rdp"><span class="header-section-number">2</span> Prepare your computer for remote desktop protocol (RDP)</h2>
+<section id="prepare-your-computer-for-remote-desktop-protocol-rdp" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="prepare-your-computer-for-remote-desktop-protocol-rdp"><span class="header-section-number">3</span> Prepare your computer for remote desktop protocol (RDP)</h2>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -264,27 +308,9 @@ Important
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Windows includes a Remote Desktop client. No separate app installation is normally required.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Mac
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Install Windows App from the Apple App Store before connecting.</strong> The app was previously called Microsoft Remote Desktop.</p>
-<p><a href="https://apps.apple.com/us/app/windows-app/id1295203466?mt=12">Get Windows App from the Mac App Store</a></p>
-<p>After you launch a workstation from MyWorkstation, open the downloaded <code>.rdp</code> file with <strong>Windows App</strong>. If macOS asks which app to use, select Windows App.</p>
+<p>Windows includes a Remote Desktop client. No separate app installation is normally required.</p>
 </div>
 </div>
 </div>
@@ -294,11 +320,29 @@ Important
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Chromebook
+<span class="screen-reader-only">Note</span>Mac
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>Install Windows App from the Apple App Store before connecting.</strong> The app was previously called Microsoft Remote Desktop.</p>
+<p><a href="https://apps.apple.com/us/app/windows-app/id1295203466?mt=12">Get Windows App from the Mac App Store</a></p>
+<p>After you launch a workstation from MyWorkstation, open the downloaded <code>.rdp</code> file with <strong>Windows App</strong>. If macOS asks which app to use, select Windows App.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Chromebook
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The original handout points Chromebook users to Microsoft’s <strong>Remote Desktop (Preview)</strong> app on Google Play. App names and availability can change, so check <a href="https://helpwiki.evergreen.edu/wiki/index.php/Guidelines_for_Using_MyWorkstation">Evergreen’s MyWorkstation guidance</a> for current Chromebook instructions before installing or connecting.</p>
 <p><a href="https://play.google.com/store/apps/details?id=com.microsoft.rdc.androidx">Open the Remote Desktop app listing on Google Play</a></p>
@@ -306,15 +350,15 @@ Important
 </div>
 </div>
 </section>
-<section id="connect-to-a-workstation" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="connect-to-a-workstation"><span class="header-section-number">3</span> Connect to a workstation</h2>
-<section id="open-the-myworkstation-portal" class="level3" data-number="3.1">
-<h3 data-number="3.1" class="anchored" data-anchor-id="open-the-myworkstation-portal"><span class="header-section-number">3.1</span> 1. Open the MyWorkstation portal</h3>
+<section id="connect-to-a-workstation" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="connect-to-a-workstation"><span class="header-section-number">4</span> Connect to a workstation</h2>
+<section id="open-the-myworkstation-portal" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="open-the-myworkstation-portal"><span class="header-section-number">4.1</span> 1. Open the MyWorkstation portal</h3>
 <p>In a browser, go to <a href="https://myworkstation.evergreen.edu">myworkstation.evergreen.edu</a>.</p>
 <p>Use your <code>@evergreen.edu</code> account to sign in.</p>
 </section>
-<section id="sign-in-and-verify-your-identity" class="level3" data-number="3.2">
-<h3 data-number="3.2" class="anchored" data-anchor-id="sign-in-and-verify-your-identity"><span class="header-section-number">3.2</span> 2. Sign in and verify your identity</h3>
+<section id="sign-in-and-verify-your-identity" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="sign-in-and-verify-your-identity"><span class="header-section-number">4.2</span> 2. Sign in and verify your identity</h3>
 <p>Enter your Evergreen account password. Complete MFA; this will require using the authentication app, or other method available from Microsoft, to verify your identity.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -322,9 +366,25 @@ Important
 <figcaption>MFA</figcaption>
 </figure>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Already Authenticated…
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>If you are already signed into Microsoft 365 on your device, you may not be prompted for your password or MFA. If you are prompted, follow the instructions to complete the sign-in process.</p>
+</div>
+</div>
+</div>
 </section>
-<section id="launch-the-workstation" class="level3" data-number="3.3">
-<h3 data-number="3.3" class="anchored" data-anchor-id="launch-the-workstation"><span class="header-section-number">3.3</span> 3. Launch the workstation</h3>
+<section id="launch-the-workstation" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="launch-the-workstation"><span class="header-section-number">4.3</span> 3. Launch the workstation</h3>
 <p>Select <strong>Access workstation</strong> (or the workstation tile you need, such as a two-monitor option if one is available). The portal downloads a Remote Desktop connection file with the <code>.rdp</code> extension.</p>
 <p><img src="./assets/images/TESC-Access-Workstation.jpg" class="img-fluid"></p>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -342,70 +402,142 @@ Tip
 </div>
 <p><img src="./assets/images/RDP-File.jpg" class="img-fluid"></p>
 </section>
-<section id="open-the-connection-file" class="level3" data-number="3.4">
-<h3 data-number="3.4" class="anchored" data-anchor-id="open-the-connection-file"><span class="header-section-number">3.4</span> 4. Open the connection file</h3>
+<section id="open-the-connection-file" class="level3" data-number="4.4">
+<h3 data-number="4.4" class="anchored" data-anchor-id="open-the-connection-file"><span class="header-section-number">4.4</span> 4. Open the connection file</h3>
 <ul>
 <li><strong>Windows:</strong> Open the downloaded <code>.rdp</code> file to start Remote Desktop Connection.</li>
 <li><strong>Mac:</strong> Open the <code>.rdp</code> file with <strong>Windows App</strong>.</li>
 <li><strong>Chromebook:</strong> Follow the current Evergreen Chromebook instructions linked above.</li>
 </ul>
 </section>
-<section id="confirm-the-connection" class="level3" data-number="3.5">
-<h3 data-number="3.5" class="anchored" data-anchor-id="confirm-the-connection"><span class="header-section-number">3.5</span> 5. Confirm the connection</h3>
+<section id="confirm-the-connection" class="level3" data-number="4.5">
+<h3 data-number="4.5" class="anchored" data-anchor-id="confirm-the-connection"><span class="header-section-number">4.5</span> 5. Confirm the connection</h3>
 <p>Your device may display a publisher or certificate confirmation before connecting. Continue only if you started this connection from the official MyWorkstation portal and the prompt matches the connection you expect. If anything looks unexpected, cancel and contact Evergreen support rather than approving it.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>RDP warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Depending on your device security settings, you may see a warning about opening the RDP file. This is normal for RDP connections.</p>
 <p><img src="./assets/images/RDP-Warning.jpg" class="img-fluid"></p>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>RDP Certificate warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>You will receive a warning about the certificate for the remote computer. This is normal for RDP connections. If you started this connection from the official MyWorkstation portal and the prompt matches the connection you expect, you can continue.</p>
 <p><img src="./assets/images/RDP-Certificate.jpeg" class="img-fluid"></p>
+</div>
+</div>
 </section>
-<section id="work-in-the-remote-desktop" class="level3" data-number="3.6">
-<h3 data-number="3.6" class="anchored" data-anchor-id="work-in-the-remote-desktop"><span class="header-section-number">3.6</span> 6. Work in the remote desktop</h3>
+<section id="work-in-the-remote-desktop" class="level3" data-number="4.6">
+<h3 data-number="4.6" class="anchored" data-anchor-id="work-in-the-remote-desktop"><span class="header-section-number">4.6</span> 6. Work in the remote desktop</h3>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Note
+<span class="screen-reader-only">Note</span>Remote Desktop Navigation on the LAN (Local Area Network)
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <p>From SC-Fire, you can RDP to other computers on the network.</p>
+<ul>
+<li>For example, you can remote into mini-HPC system SC-CAL-R-00.</li>
+<li>you can remote into SSC Staff computers.</li>
+</ul>
 </div>
 </div>
-<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Note
+<span class="screen-reader-only">Warning</span>Important Considerations
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Files and applications inside the remote session may be separate from those on your own device. Save your work to an approved location you can access later.</p>
-</div>
-</div>
-</section>
-<section id="applications" class="level3" data-number="3.7">
-<h3 data-number="3.7" class="anchored" data-anchor-id="applications"><span class="header-section-number">3.7</span> 7. Applications</h3>
-<section id="sumatrapdf" class="level4" data-number="3.7.1">
-<h4 data-number="3.7.1" class="anchored" data-anchor-id="sumatrapdf"><span class="header-section-number">3.7.1</span> SumatraPDF</h4>
-<p><img src="./assets/images/Sumatra-PDF.jpg" class="img-fluid"> - PDF Reader</p>
-</section>
-<section id="irfanview" class="level4" data-number="3.7.2">
-<h4 data-number="3.7.2" class="anchored" data-anchor-id="irfanview"><span class="header-section-number">3.7.2</span> IRfanview</h4>
-<p><img src="./assets/images/Irfanview.jpg" class="img-fluid"> - Image Viewer</p>
-</section>
-</section>
-</section>
-<section id="sign-out-or-disconnect-when-finished" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="sign-out-or-disconnect-when-finished"><span class="header-section-number">4</span> Sign out or disconnect when finished</h2>
 <ul>
-<li>Sign out will close (terminate) all programs and end the session. You will need to start a new session next time you connect.</li>
-<li>Disconnect will leave programs running on the remote computer. You can reconnect later to continue your work.</li>
+<li>Files and applications inside the remote session may be separate from those on your own device. Save your work to an approved location you can access later.</li>
+<li>Your desktop shortcuts and internet bookmarks will not be accessible in SC-Fire and will need to be saved to your OneDrive folder prior to using the RDP.</li>
+<li>Save your work to an approved location you can access later. OneDrive is a good choice for saving files you want to access later from your own device.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="microsoft-onedrive" class="level3" data-number="4.7">
+<h3 data-number="4.7" class="anchored" data-anchor-id="microsoft-onedrive"><span class="header-section-number">4.7</span> 7. Microsoft OneDrive</h3>
+<ul>
+<li><p>If you see OneDrive in the system tray greyed out, it means you are not logged into OneDrive. You will need to log in to use OneDrive. <img src="./assets/images/OneDrive-system-tray.jpg" class="img-fluid" alt="OneDrive greyed out"></p></li>
+<li><p>If you don’t see OneDrive in the system tray, open it from the Windows start menu. You will need to log in to use OneDrive.</p></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="./assets/images/OneDrive-app.jpg" class="img-fluid figure-img"></p>
+<figcaption>OneDrive App</figcaption>
+</figure>
+</div>
+<ul>
+<li>Log into OneDrive with your Evergreen account. You may need to verify your identity with MFA.</li>
+</ul>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Desktop files
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Files saved to the desktop while using the RDP will be accessible on a future RDP session but will not be available on your desktop from other devices. Save files to OneDrive or another approved location if you want to access them later from your own device.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="standard-applications-on-sc-fire" class="level3" data-number="4.8">
+<h3 data-number="4.8" class="anchored" data-anchor-id="standard-applications-on-sc-fire"><span class="header-section-number">4.8</span> 8. Standard Applications on SC-Fire</h3>
+<section id="sumatrapdf" class="level4" data-number="4.8.1">
+<h4 data-number="4.8.1" class="anchored" data-anchor-id="sumatrapdf"><span class="header-section-number">4.8.1</span> SumatraPDF</h4>
+<p><img src="./assets/images/Sumatra-PDF.jpg" class="img-fluid" alt="PDF Reader"> - PDF Reader</p>
+</section>
+<section id="irfanview" class="level4" data-number="4.8.2">
+<h4 data-number="4.8.2" class="anchored" data-anchor-id="irfanview"><span class="header-section-number">4.8.2</span> IRfanview</h4>
+<p><img src="./assets/images/Irfanview.jpg" class="img-fluid" alt="Image Viewer"> - Image Viewer</p>
+</section>
+</section>
+</section>
+<section id="tips-tricks-best-practices" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="tips-tricks-best-practices"><span class="header-section-number">5</span> 9. Tips &amp; Tricks (Best Practices)</h2>
+<ul>
+<li>Clipboard should be available between your local device and the remote desktop. Copy and paste text or files as needed.</li>
+<li>If you rely heavily on browser bookmarks, consider setting up an account with the browser provider (e.g., Firefox, Chrome) and signing in to sync bookmarks across devices. This will allow you to access your bookmarks from the remote desktop.</li>
 </ul>
 </section>
-<section id="troubleshooting" class="level2" data-number="5">
-<h2 data-number="5" class="anchored" data-anchor-id="troubleshooting"><span class="header-section-number">5</span> Troubleshooting</h2>
+<section id="sign-out-or-disconnect-when-finished" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="sign-out-or-disconnect-when-finished"><span class="header-section-number">6</span> 10. Sign out or disconnect when finished</h2>
+<ul>
+<li><strong><em>Sign out</em></strong> will close (terminate) all programs and end the session. You will need to start a new session next time you connect.</li>
+<li><strong><em>Disconnect</em></strong> will leave programs running on the remote computer. You can reconnect later to continue your work.</li>
+</ul>
+</section>
+<section id="troubleshooting" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="troubleshooting"><span class="header-section-number">7</span> Troubleshooting</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 22%">
