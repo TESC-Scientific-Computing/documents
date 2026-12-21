@@ -111,7 +111,7 @@ The original handout points Chromebook users to Microsoft's **Remote Desktop (Pr
 
 ## Connect to a workstation
 
-### 1. Open the MyWorkstation portal
+### Open the MyWorkstation portal
 
 In a browser, go to [myworkstation.evergreen.edu](https://myworkstation.evergreen.edu).
 
@@ -130,7 +130,7 @@ Enter your Evergreen account password. Complete MFA; this will require using the
 If you are already signed into Microsoft 365 on your device, you may not be prompted for your password or MFA. If you are prompted, follow the instructions to complete the sign-in process.
 :::
 
-### 3. Launch the workstation
+### Launch the workstation
 
 Select **Access workstation** (or the workstation tile you need, such as a two-monitor option if one is available). The portal downloads a Remote Desktop connection file with the `.rdp` extension.
 
@@ -144,13 +144,13 @@ If you don't see the download, check your browser's download list or your device
 ![](/assets/images/RDP-File.jpg)
 
 
-### 4. Open the connection file
+#### Open the connection file
 
 - **Windows:** Open the downloaded `.rdp` file to start Remote Desktop Connection.
 - **Mac:** Open the `.rdp` file with **Windows App**.
 - **Chromebook:** Follow the current Evergreen Chromebook instructions linked above.
 
-### 5. Confirm the connection
+### Confirm the connection
 
 Your device may display a publisher or certificate confirmation before connecting. Continue only if you started this connection from the official MyWorkstation portal and the prompt matches the connection you expect. If anything looks unexpected, cancel and contact Evergreen support rather than approving it.
 
@@ -173,7 +173,7 @@ You will receive a warning about the certificate for the remote computer. This i
 :::
 
 
-### 6. Work in the remote desktop
+### Work in the remote desktop
 
 ::: {.callout-note}
 ## Remote Desktop Navigation on the LAN (Local Area Network)
@@ -194,7 +194,7 @@ From SC-Fire, you can RDP to other computers on the network.
 
 :::
 
-### 7. Microsoft OneDrive
+### Microsoft OneDrive
 
 - If you see OneDrive in the system tray greyed out, it means you are not logged into OneDrive. You will need to log in to use OneDrive.
 ![OneDrive greyed out](/assets/images/OneDrive-system-tray.jpg)
@@ -211,7 +211,7 @@ From SC-Fire, you can RDP to other computers on the network.
 :::
 
 
-### 8. Standard Applications on SC-Fire
+### Standard Applications on SC-Fire
 
 #### SumatraPDF
 ![PDF Reader](/assets/images/Sumatra-PDF.jpg)
@@ -221,13 +221,13 @@ From SC-Fire, you can RDP to other computers on the network.
 ![Image Viewer](/assets/images/Irfanview.jpg)
 - Image Viewer
 
-## 9. Tips & Tricks (Best Practices)
+## Tips & Tricks (Best Practices)
 
 - Clipboard should be available between your local device and the remote desktop. Copy and paste text or files as needed.
 - If you rely heavily on browser bookmarks, consider setting up an account with the browser provider (e.g., Firefox, Chrome) and signing in to sync bookmarks across devices. This will allow you to access your bookmarks from the remote desktop.
 
 
-## 10. Sign out or disconnect when finished
+## Sign out or disconnect when finished
 
 - ***Sign out*** will close (terminate) all programs and end the session. You will need to start a new session next time you connect.
 - ***Disconnect*** will leave programs running on the remote computer. You can reconnect later to continue your work.

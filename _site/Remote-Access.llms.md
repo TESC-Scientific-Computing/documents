@@ -88,7 +88,7 @@ Use Evergreen’s [MyWorkstation](https://myworkstation.evergreen.edu) portal to
 
 ## 4 Connect to a workstation
 
-### 4.1 1. Open the MyWorkstation portal
+### 4.1 Open the MyWorkstation portal
 
 In a browser, go to [myworkstation.evergreen.edu](https://myworkstation.evergreen.edu).
 
@@ -106,7 +106,7 @@ MFA
 >
 > If you are already signed into Microsoft 365 on your device, you may not be prompted for your password or MFA. If you are prompted, follow the instructions to complete the sign-in process.
 
-### 4.3 3. Launch the workstation
+### 4.3 Launch the workstation
 
 Select **Access workstation** (or the workstation tile you need, such as a two-monitor option if one is available). The portal downloads a Remote Desktop connection file with the `.rdp` extension.
 
@@ -118,13 +118,13 @@ Select **Access workstation** (or the workstation tile you need, such as a two-m
 
 ![](./assets/images/RDP-File.jpg)
 
-### 4.4 4. Open the connection file
+#### 4.3.1 Open the connection file
 
 - **Windows:** Open the downloaded `.rdp` file to start Remote Desktop Connection.
 - **Mac:** Open the `.rdp` file with **Windows App**.
 - **Chromebook:** Follow the current Evergreen Chromebook instructions linked above.
 
-### 4.5 5. Confirm the connection
+### 4.4 Confirm the connection
 
 Your device may display a publisher or certificate confirmation before connecting. Continue only if you started this connection from the official MyWorkstation portal and the prompt matches the connection you expect. If anything looks unexpected, cancel and contact Evergreen support rather than approving it.
 
@@ -140,7 +140,7 @@ Your device may display a publisher or certificate confirmation before connectin
 >
 > ![](./assets/images/RDP-Certificate.jpeg)
 
-### 4.6 6. Work in the remote desktop
+### 4.5 Work in the remote desktop
 
 > **NOTE:**
 >
@@ -155,7 +155,7 @@ Your device may display a publisher or certificate confirmation before connectin
 > - Your desktop shortcuts and internet bookmarks will not be accessible in SC-Fire and will need to be saved to your OneDrive folder prior to using the RDP.
 > - Save your work to an approved location you can access later. OneDrive is a good choice for saving files you want to access later from your own device.
 
-### 4.7 7. Microsoft OneDrive
+### 4.6 Microsoft OneDrive
 
 - If you see OneDrive in the system tray greyed out, it means you are not logged into OneDrive. You will need to log in to use OneDrive. ![OneDrive greyed out](./assets/images/OneDrive-system-tray.jpg)
 
@@ -171,22 +171,22 @@ OneDrive App
 >
 > - Files saved to the desktop while using the RDP will be accessible on a future RDP session but will not be available on your desktop from other devices. Save files to OneDrive or another approved location if you want to access them later from your own device.
 
-### 4.8 8. Standard Applications on SC-Fire
+### 4.7 Standard Applications on SC-Fire
 
-#### 4.8.1 SumatraPDF
+#### 4.7.1 SumatraPDF
 
 ![PDF Reader](./assets/images/Sumatra-PDF.jpg) - PDF Reader
 
-#### 4.8.2 IRfanview
+#### 4.7.2 IRfanview
 
 ![Image Viewer](./assets/images/Irfanview.jpg) - Image Viewer
 
-## 5 9. Tips & Tricks (Best Practices)
+## 5 Tips & Tricks (Best Practices)
 
 - Clipboard should be available between your local device and the remote desktop. Copy and paste text or files as needed.
 - If you rely heavily on browser bookmarks, consider setting up an account with the browser provider (e.g., Firefox, Chrome) and signing in to sync bookmarks across devices. This will allow you to access your bookmarks from the remote desktop.
 
-## 6 10. Sign out or disconnect when finished
+## 6 Sign out or disconnect when finished
 
 - ***Sign out*** will close (terminate) all programs and end the session. You will need to start a new session next time you connect.
 - ***Disconnect*** will leave programs running on the remote computer. You can reconnect later to continue your work.
