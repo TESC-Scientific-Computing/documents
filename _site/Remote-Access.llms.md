@@ -14,7 +14,7 @@ December 22, 2026
 
 ## 1 Overview
 
-Use Evergreen’s [MyWorkstation](https://myworkstation.evergreen.edu) portal to connect to Science Operations Gateway computer [SC-Fire](#sc-fire). Once connected to SC-Fire, you can RDP into other computers on the network. E.g. You can remote into mini-HPC system SC-CAL-R-00
+Use Evergreen’s [MyWorkstation](https://myworkstation.evergreen.edu) service to connect to Science Operations Gateway computer [SC-Fire](#sc-fire). Once connected to SC-Fire, you can RDP into other computers on the network. E.g. You can remote into mini-HPC system SC-CAL-R-00
 
 > **CAUTION:**
 >
@@ -41,7 +41,7 @@ Use Evergreen’s [MyWorkstation](https://myworkstation.evergreen.edu) portal to
 
 > **IMPORTANT:**
 >
-> [Microsoft MFA (multi-factor authentication)](https://portal.microsoft.com/) is required for Evergreen accounts using the [MyWorkstation portal](https://myworkstation.evergreen.edu).
+> [Microsoft MFA (multi-factor authentication)](https://portal.microsoft.com/) is required for Evergreen accounts using the [MyWorkstation service](https://myworkstation.evergreen.edu).
 >
 > ***All browsers should work, but if you run into an issue/error, try another browser.***
 >
