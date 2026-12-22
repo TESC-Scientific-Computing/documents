@@ -4,4 +4,4 @@
 
 - [Science Operations Remote Access](Remote-Access.llms.md)
 - [About](about.llms.md)
-- [TESC-Scientific-Computing](index.llms.md)
+- [TESC-Scientific-Computing Documentation Portal](index.llms.md)

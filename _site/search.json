@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "Remote-Access.html",
-    "href": "Remote-Access.html",
-    "title": "Science Operations Remote Access",
-    "section": "",
-    "text": "{{ include “/mermaid/_rdp-sc-fire-flow.mmd” }}"
-  },
-  {
     "objectID": "Remote-Access.html#overview",
     "href": "Remote-Access.html#overview",
     "title": "Science Operations Remote Access",
