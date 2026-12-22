@@ -1,0 +1,45 @@
+flowchart LR
+    Device(["Your Device"])
+
+    %% 1. Device Prep
+    Device --> Win("Windows: Built-in RDP")
+    Device --> Mac("Mac: Windows App")
+    Device --> CB("Chromebook: RD Preview")
+
+    %% 2. Portal & Auth Flow
+    Win & Mac & CB --> Portal("myworkstation.evergreen.edu<br/>Sign In + Microsoft MFA")
+    Portal --> RDP("Download & Open .rdp<br/>(Expires / Confirm Cert)")
+    RDP --> SCFire(["SC-Fire Gateway"])
+
+    %% 3. Work on SC-Fire
+    SCFire --> LAN["LAN RDP"]
+    LAN --- HPC("SC-CAL-R-00 (mini-HPC)")
+    LAN --- SSC("SSC Staff PCs")
+
+    SCFire --> Tools["Files & Local Apps"]
+    Tools --- OD("Microsoft OneDrive")
+    Tools --- Giga("Gigatrak Test & Dev")
+
+    %% 4. End of Flow
+    HPC & SSC & OD & Giga --> Exit["When Finished"]
+    Exit --> SO(["Sign Out (Ends Session)"])
+    Exit --> DC(["Disconnect (Keeps Running)"])
+
+    %% Styles
+    classDef root fill:#222,color:#fff,stroke:#222,font-weight:bold
+    classDef prep fill:#fff,stroke:#3d5a73,color:#3d5a73
+    classDef auth fill:#fff,stroke:#1a73e8,color:#1a73e8
+    classDef gateway fill:#2e8b57,color:#fff,stroke:#2e8b57,font-weight:bold
+    classDef lan fill:#fff,stroke:#e06620,color:#e06620
+    classDef tools fill:#fff,stroke:#674ea7,color:#674ea7
+    classDef exit fill:#fff,stroke:#c23b68,color:#c23b68
+    classDef exitEnd fill:#c23b68,stroke:#c23b68,color:#fff
+
+    class Device root
+    class Win,Mac,CB prep
+    class Portal,RDP auth
+    class SCFire gateway
+    class LAN,HPC,SSC lan
+    class Tools,OD,Giga tools
+    class Exit exit
+    class SO,DC exitEnd

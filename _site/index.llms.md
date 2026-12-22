@@ -1,4 +1,4 @@
-# TESC-Scientific-Computing
+# TESC-Scientific-Computing Documentation Portal
 
 # Documents
 

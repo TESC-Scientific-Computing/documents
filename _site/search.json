@@ -4,14 +4,14 @@
     "href": "Remote-Access.html",
     "title": "Science Operations Remote Access",
     "section": "",
-    "text": "Use Evergreen’s MyWorkstation portal to connect to Science Operations Gateway computer SC-Fire. Once connected to SC-Fire, you can RDP into other computers on the network. E.g. You can remote into mini-HPC system SC-CAL-R-00\n\n\n\n\n\n\nCautionPersonal vs. work computers\n\n\n\n\n\nDon’t bring down the network with your personal device, so if you have your work computer, use that. Otherwise make sure your personal device is up to date with the latest security patches.\n\n\n\n\n\n\n\n\n\nNoteSC-Fire\n\n\n\n\n\n\nRDP Gateway to other computers on the LAN.\nOn the office network.\nRuns Gigatrak Testing & Development instance.\n\n\n\n\n\n\n\nNon-Windows devices: Ensure you have necessary apps installed (Windows App for Mac, Remote Desktop for Chromebook).\nSign in to MyWorkstation.\nLaunch Workstation from MyWorkstation and open the downloaded .rdp file.\nSign out or disconnect from the remote Windows session when you’re finished.\n\n\n\n\n\n\n\nWarningRDP files\n\n\n\n\n\nRDP files are time sensitive and expire after a period of time. If you try to use an expired RDP file, you will need to download a new one from the MyWorkstation portal. RDP files are used to establish a remote desktop connection to a Windows machine. They contain the necessary information to connect to the remote computer, such as the IP address, port number, and authentication details."
+    "text": "{{ include “/mermaid/_rdp-sc-fire-flow.mmd” }}"
   },
   {
     "objectID": "Remote-Access.html#overview",
     "href": "Remote-Access.html#overview",
     "title": "Science Operations Remote Access",
-    "section": "",
-    "text": "Use Evergreen’s MyWorkstation portal to connect to Science Operations Gateway computer SC-Fire. Once connected to SC-Fire, you can RDP into other computers on the network. E.g. You can remote into mini-HPC system SC-CAL-R-00\n\n\n\n\n\n\nCautionPersonal vs. work computers\n\n\n\n\n\nDon’t bring down the network with your personal device, so if you have your work computer, use that. Otherwise make sure your personal device is up to date with the latest security patches.\n\n\n\n\n\n\n\n\n\nNoteSC-Fire\n\n\n\n\n\n\nRDP Gateway to other computers on the LAN.\nOn the office network.\nRuns Gigatrak Testing & Development instance.\n\n\n\n\n\n\n\nNon-Windows devices: Ensure you have necessary apps installed (Windows App for Mac, Remote Desktop for Chromebook).\nSign in to MyWorkstation.\nLaunch Workstation from MyWorkstation and open the downloaded .rdp file.\nSign out or disconnect from the remote Windows session when you’re finished.\n\n\n\n\n\n\n\nWarningRDP files\n\n\n\n\n\nRDP files are time sensitive and expire after a period of time. If you try to use an expired RDP file, you will need to download a new one from the MyWorkstation portal. RDP files are used to establish a remote desktop connection to a Windows machine. They contain the necessary information to connect to the remote computer, such as the IP address, port number, and authentication details."
+    "section": "1 Overview",
+    "text": "1 Overview\nUse Evergreen’s MyWorkstation portal to connect to Science Operations Gateway computer SC-Fire. Once connected to SC-Fire, you can RDP into other computers on the network. E.g. You can remote into mini-HPC system SC-CAL-R-00\n\n\n\n\n\n\nCautionPersonal vs. work computers\n\n\n\n\n\nDon’t bring down the network with your personal device, so if you have your work computer, use that. Otherwise make sure your personal device is up to date with the latest security patches.\n\n\n\n\n\n\n\n\n\nNoteSC-Fire\n\n\n\n\n\n\nRDP Gateway to other computers on the LAN.\nOn the office network.\nRuns Gigatrak Testing & Development instance.\n\n\n\n\n\n1.1 At a glance\n\nNon-Windows devices: Ensure you have necessary apps installed (Windows App for Mac, Remote Desktop for Chromebook).\nSign in to MyWorkstation.\nLaunch Workstation from MyWorkstation and open the downloaded .rdp file.\nSign out or disconnect from the remote Windows session when you’re finished.\n\n\n\n\n\n\n\nWarningRDP files\n\n\n\n\n\nRDP files are time sensitive and expire after a period of time. If you try to use an expired RDP file, you will need to download a new one from the MyWorkstation portal. RDP files are used to establish a remote desktop connection to a Windows machine. They contain the necessary information to connect to the remote computer, such as the IP address, port number, and authentication details."
   },
   {
     "objectID": "Remote-Access.html#before-you-begin",
@@ -60,12 +60,12 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "Scientific Computing at The Evergreen State College (TESC) documentation portal. This portal provides information and resources for students, faculty, and staff."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "TESC-Scientific-Computing",
+    "title": "TESC-Scientific-Computing Documentation Portal",
     "section": "",
     "text": "Documents\n\nRemote Access"
   }

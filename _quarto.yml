@@ -1,5 +1,9 @@
 project:
   type: website
+  preview:
+    browser: true
+    watch-inputs: true
+    navigate: false
 
 website:
   title: "Scientific-Computing Documentation"
@@ -12,11 +16,17 @@ website:
 
 format:
   html:
+    page-layout: full
     theme:
       - solar
       - brand
     css: styles.css
     toc: true
+    code-copy: true
+    code-link: true
+    from: markdown+emoji
 
 
-
+execute:
+  freeze: auto
+  cache: false

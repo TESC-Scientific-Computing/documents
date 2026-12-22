@@ -8,7 +8,9 @@ David Geeraerts
 
 Published
 
-December 21, 2026
+December 22, 2026
+
+![](./assets/images/RDP-gemini-mermaid-final.svg)
 
 ## 1 Overview
 

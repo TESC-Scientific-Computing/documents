@@ -13,6 +13,8 @@ format:
     link-external-newwindow: true
 ---
 
+![](/assets/images/RDP-gemini-mermaid-final.svg)
+
 ## Overview
 Use Evergreen's [MyWorkstation](https://myworkstation.evergreen.edu) portal to connect to Science Operations Gateway computer [SC-Fire].
 Once connected to SC-Fire, you can RDP into other computers on the network.
