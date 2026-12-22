@@ -248,14 +248,50 @@ Important
 <div class="callout-body-container callout-body">
 <p><a href="https://portal.microsoft.com/">Microsoft MFA (multi-factor authentication)</a> is required for Evergreen accounts using the <a href="https://myworkstation.evergreen.edu">MyWorkstation portal</a>.</p>
 <p><strong><em>All browsers should work, but if you run into an issue/error, try another browser.</em></strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Browser</th>
+<th style="text-align: left;">Rendering Engine</th>
+<th style="text-align: left;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>DuckDuckGo</strong></td>
+<td style="text-align: left;"><strong>Blink</strong> (Windows, Android)<br><strong>WebKit</strong> (macOS, iOS)</td>
+<td style="text-align: left;">Uses the operating system’s native WebView rather than bundling its own engine.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Firefox</strong></td>
+<td style="text-align: left;"><a href="https://blog.mozilla.org/netpolicy/2026/03/23/competition-innovation-and-the-future-of-the-web/"><strong>Gecko</strong></a></td>
+<td style="text-align: left;">Uses WebKit on iOS (outside regional regulatory exceptions).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Chromium</strong></td>
+<td style="text-align: left;"><a href="https://www.chromium.org/blink/"><strong>Blink</strong></a></td>
+<td style="text-align: left;">Open-source base project for Chrome, Edge, and many other browsers.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Google Chrome</strong></td>
+<td style="text-align: left;"><a href="https://developer.chrome.com/docs/web-platform/blink"><strong>Blink</strong></a></td>
+<td style="text-align: left;">Uses WebKit on iOS (outside regional regulatory exceptions).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Microsoft Edge</strong></td>
+<td style="text-align: left;"><strong>Blink</strong></td>
+<td style="text-align: left;">Uses WebKit on iOS (outside regional regulatory exceptions).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Safari</strong></td>
+<td style="text-align: left;"><a href="https://webkit.org/"><strong>WebKit</strong></a></td>
+<td style="text-align: left;">Apple’s native browser for macOS, iOS, and iPadOS.</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><p>DuckDuckGo</p></li>
-<li><p>Firefox</p></li>
-<li><p>Chromium</p></li>
-<li><p>Google Chrome</p></li>
-<li><p>Microsoft Edge</p></li>
-<li><p>Safari</p></li>
-<li><p>boutique browsers {Brave, Vivaldi, LadyBird} may work, but are not officially supported.</p></li>
+<li>boutique browsers {Brave, Vivaldi, LadyBird} may work, but are not officially supported.</li>
+<li>Mac users should note that <strong><em>Safari</em></strong> uses WebKit, which is older than the other engines and may not support all features.</li>
 </ul>
 </div>
 </div>

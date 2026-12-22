@@ -45,19 +45,10 @@ Use Evergreen’s [MyWorkstation](https://myworkstation.evergreen.edu) portal to
 >
 > ***All browsers should work, but if you run into an issue/error, try another browser.***
 >
-> - DuckDuckGo
->
-> - Firefox
->
-> - Chromium
->
-> - Google Chrome
->
-> - Microsoft Edge
->
-> - Safari
+> [TABLE]
 >
 > - boutique browsers {Brave, Vivaldi, LadyBird} may work, but are not officially supported.
+> - Mac users should note that ***Safari*** uses WebKit, which is older than the other engines and may not support all features.
 
 > **NOTE:**
 >

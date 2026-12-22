@@ -57,16 +57,17 @@ RDP files are used to establish a remote desktop connection to a Windows machine
 
 ***All browsers should work, but if you run into an issue/error, try another browser.***
 
-- DuckDuckGo
-- Firefox
-- Chromium
-- Google Chrome
-- Microsoft Edge
-- Safari
+| Browser            | Rendering Engine                                                                                             | Notes                                                                           |
+|:-------------------|:-------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------|
+| **DuckDuckGo**     | **Blink** (Windows, Android)<br>**WebKit** (macOS, iOS)                                                      | Uses the operating system's native WebView rather than bundling its own engine. |
+| **Firefox**        | [**Gecko**](https://blog.mozilla.org/netpolicy/2026/03/23/competition-innovation-and-the-future-of-the-web/) | Uses WebKit on iOS (outside regional regulatory exceptions).                    |
+| **Chromium**       | [**Blink**](https://www.chromium.org/blink/)                                                                 | Open-source base project for Chrome, Edge, and many other browsers.             |
+| **Google Chrome**  | [**Blink**](https://developer.chrome.com/docs/web-platform/blink)                                            | Uses WebKit on iOS (outside regional regulatory exceptions).                    |
+| **Microsoft Edge** | **Blink**                                                                                                    | Uses WebKit on iOS (outside regional regulatory exceptions).                    |
+| **Safari**         | [**WebKit**](https://webkit.org/)                                                                            | Apple's native browser for macOS, iOS, and iPadOS.                              |
 
 - boutique browsers {Brave, Vivaldi, LadyBird} may work, but are not officially supported.
-
-
+- Mac users should note that ***Safari*** uses WebKit, which is older than the other engines and may not support all features.
 
 :::
 
